@@ -12,9 +12,9 @@
 |----------|---------|---------|---------|---------|
 |Authentication|||||
 |Storing and dispensing|||||
-|Cost||Datum|||
+|Cost|||||
 |Notification|||||
-|Portability||Datum|||
+|Portability|||||
 |+Score|||||
 |-Score|||||
 |Total|||||
@@ -30,7 +30,7 @@
 |Concept 2||||
 ||Authentication|||
 ||Storing and dispensing|||
-||Cost|Datum||
+||Cost|||
 ||Notification|||
 ||Portability|||
 |Concept 3||||
