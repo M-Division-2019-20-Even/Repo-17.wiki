@@ -5,6 +5,7 @@
  
 ## 1.KSHITIJ MANI TIWARI   (1301) 
 ## 2.SAIKIRAN              (1336)
-## 3.AMIT                  (13)
-## 4.EKANATH               (13)
-## 5.BASAVARAJ             (13)
+## 3.EKNATH TUKADE         (1338)
+## 4.BASAVARAJ             (1342)
+## 5.T AMITHA VIKRAMA      (1365)
+
