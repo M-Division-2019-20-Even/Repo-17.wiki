@@ -1,11 +1,10 @@
-#                      TEAM 17
+Welcome to the TEAM-17 wiki!
 
-
-
- 
-## 1.KSHITIJ MANI TIWARI   (1301) 
-## 2.SAIKIRAN              (1336)
-## 3.EKNATH TUKADE         (1338)
-## 4.BASAVARAJ             (1342)
-## 5.T AMITHA VIKRAMA      (1365)
+|SL.no|NAME|USN|ROLL_no|Contact_no.|Email_Id|
+|--|--|--|--|--|--|
+1.|KSHITIJ MANI TIWARI|01fe19bcs156|1301|01fe19bcs156@kletech.ac.in|
+2.|SAIKIRAN|01FE19BEC210|1336|01FE19BEC210@kletech.ac.in|
+3.|EKNATH TUKADE|01FE19BEC213|1338|01FE19BEC213@kletech.ac.in|
+4.|BASAVARAJ|01FE19BEC217|1342|01FE19BEC217@kletech.ac.in|
+5.|T AMITHA VIKRAMA|01FE19BEC241|1365|01FE19BEC241@kletech.ac.in|
 
