@@ -1,7 +1,7 @@
 Welcome to the TEAM-17 wiki!
 
 |SL.no|NAME|USN|ROLL_no|Email_Id|
-|--|--|--|--|--|--|
+|--|--|--|--|--|
 1.|KSHITIJ MANI TIWARI|01fe19bcs156|1301|01fe19bcs156@kletech.ac.in|
 2.|SAIKIRAN|01FE19BEC210|1336|01FE19BEC210@kletech.ac.in|
 3.|EKNATH TUKADE|01FE19BEC213|1338|01FE19BEC213@kletech.ac.in|
